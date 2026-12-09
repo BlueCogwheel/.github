@@ -13,7 +13,7 @@
 
 | Project | Description | License |
 | :--- | :--- | :---: |
-| **[SolidSprite](https://github.com/BlueCogwheel/solidsprite)** | Turnkey CPU-only 2D sprite to greedy-meshed 3D cutout generator for Unity 6 URP 17+ (`com.bluecogwheel.solidsprite`) | MPL-2.0 |
+| <img src="https://raw.githubusercontent.com/BlueCogwheel/solidsprite/main/docs/media/solidsprite_logo.png" alt="" width="24" valign="middle" /> **[SolidSprite](https://github.com/BlueCogwheel/solidsprite)** | Turnkey CPU-only 2D sprite to greedy-meshed 3D cutout generator for Unity 6 URP 17+ (`com.bluecogwheel.solidsprite`) | MPL-2.0 |
 
 ---
 
